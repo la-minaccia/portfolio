@@ -59,9 +59,9 @@ export default function App() {
             {/* NAVBAR */}
             <nav className="fixed top-0 w-full bg-slate-900/80 backdrop-blur-md z-50 border-b border-slate-800">
                 <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-          <span className="text-xl font-bold tracking-wider text-indigo-400">
+        <span className="text-xl font-bold tracking-wider text-white">
             la_minaccia
-          </span>
+        </span>
 
                     {/* Desktop Nav */}
                     <div className="hidden md:flex space-x-6 text-sm font-medium text-slate-300">
